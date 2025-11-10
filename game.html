@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <header>
+        <img src="logo.png" class="logo">
+        <nav>
+            <ul>
+                <li class="l1"><a href="index.html"><i class="fa-solid fa-house"></i></a></li>
+                <li class="l1"><a href="history.html"><i class="fa-solid fa-clock-rotate-left"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+    <p id="username" class="sec"></p>
+
+    <div class="game-area sec">
+        <div class="player sec">
+            <h3>Player</h3>
+            <div id="playerHand" class="hand">✊</div>
+        </div>
+        <h2 class="sec">vs</h2>
+        <div class="computer sec">
+            <h3>Computer</h3>
+            <div id="computerHand" class="hand">✊</div>
+        </div>
+    </div>
+
+    <div class="choices">
+        <button onclick="play('rock')"><i class="fa-solid fa-hand-back-fist"></i> Rock</button>
+        <button onclick="play('paper')"><i class="fa-solid fa-file-lines"></i> Paper</button>
+        <button onclick="play('scissors')"><i class="fa-solid fa-scissors"></i> Scissors</button>
+    </div>
+
+    <div class="result" id="result"></div>
+    <div class="pointer" id="points"></div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
